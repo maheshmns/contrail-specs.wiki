@@ -459,6 +459,22 @@ workflow.
   Source, Source Port, Direction, Destination Type, Destination, Destination
 Ports, Protocol, Action, Advanced
 
+# 4.7 Deliverables
+
+The first phase of this feature is targeted to be released in R1911. As part
+of this deliverable the following will be implemented:
+
+- EVPN service-chaining support for inter-LR routing
+  -  LR will be exposed to UI to be added as the src/dest of the network
+     policies that are used to configure service-chains
+  -  LR to non-LR MUST NOT be allowed
+  -  Inter-LR communication MUST be via service-chains.
+- The supported LR service-chaining scenarios are
+  -  VM -> SC -> BMS
+  -  BMS -> SC -> VM
+  -  VM -> SC -> VM
+  -  BMS -> SC -> BMS
+
 # 5. Implementation
 
 # 5.1 Control-node changes
